@@ -1,4 +1,4 @@
-# Welcome to the Group-D3-Repo wiki! mentor Vijay rayar sir
+# Welcome to the Group-D3-Repo wiki! mentor Prof. Vijay Rayar sir
 # WELCOME TO FIRST ASSIGNMNET OF BASAVESH D3 GROUP
 ## COURSE ENGNEERING EXPLORATION 
 ### Group number - D3  Group size - 3
