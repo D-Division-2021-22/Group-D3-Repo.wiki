@@ -34,10 +34,7 @@
    T = F * r
         = 0.68 * 3.1
            = 2.1 Nm  
-Motor Sizing
-          
-     Servo motor
-Adapter = 9v , 3A
+
 
 
 
