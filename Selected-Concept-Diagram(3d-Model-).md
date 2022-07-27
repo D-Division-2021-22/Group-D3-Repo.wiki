@@ -1,2 +1,8 @@
-![WhatsApp Image 2022-06-08 at 10 19 36 PM (1)](https://user-images.githubusercontent.com/105410339/172673287-7bd4ef50-4900-4e2b-98cd-f47b215aaacf.jpeg)
+| Automatic sanitizer |
+![expo 3](https://user-images.githubusercontent.com/105410339/181297817-d0637e06-6416-4c8e-bcde-6186af0350a4.jpeg)
+  
+
+| Pill dispenser |
+ 
+![expo basu](https://user-images.githubusercontent.com/105410339/181298409-9ec6a5c9-55c8-460f-b0c6-dbc4790d7311.jpeg)
 
