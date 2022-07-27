@@ -62,18 +62,18 @@
 
    # MODEL
       Mass of the  total model = m = 3.2kg
-Torque = T = F * r 
-        F = Force
-        r = radius
-      where F = u * m
-              = 0.85 * 3.2
-               = 2.72 N
-   T = F * r
-        = 1.87 * 2.72
-           = 4.9 Nm  
-# Motor sizing
-   4 Dc motors = 100 rpm
-     Adapter = 9v
-     current = 12A
+                  Torque = T = F * r 
+                      F = Force
+                       r = radius
+                         where F = u * m
+                               = 0.85 * 3.2
+                                      = 2.72 N
+                                T = F * r
+                                   = 1.87 * 2.72
+                                     = 4.9 Nm  
+           #   Motor sizing
+                4 Dc motors = 100 rpm
+                         Adapter = 9v
+                             current = 12A
 
 
