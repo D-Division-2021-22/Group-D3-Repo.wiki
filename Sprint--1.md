@@ -21,7 +21,7 @@
 
 
 
-## Motor Sizing and 
+## MOTOR SIZING AND ADAPTER CALCULATIONS 
 
 
 
