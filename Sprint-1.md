@@ -10,7 +10,8 @@
 
 | Pill dispenser |
  
-![expo basu](https://user-images.githubusercontent.com/105410339/181298409-9ec6a5c9-55c8-460f-b0c6-dbc4790d7311.jpeg)
+![ooooo](https://user-images.githubusercontent.com/105410339/181305740-31c06679-052d-4bf4-b704-308056d98824.jpeg)
+
 
 
 | Ointment dispensor |
@@ -18,5 +19,5 @@
 ![image](https://user-images.githubusercontent.com/105410339/181303972-9caae29c-121f-4e67-b0e3-e253b14e2700.png)
 
 
-gihgiuhuoiuiohlohoihohihiohilhioohiiohiojiojhio
+
 
