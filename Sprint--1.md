@@ -30,7 +30,7 @@
         r = radius
       where F = u * m
               = 0.85 * 0.8
-               = 0.68
+               = 0.68 N
    T = F * r
         = 0.68 * 3.1
            = 2.1 Nm  
@@ -43,12 +43,21 @@
         r = radius
       where F = u * m
               = 0.85 * 0.7
-               = 0.595
+               = 0.595 N 
    T = F * r
         = 0.595 * 2.5
            = 1.48 Nm  
 
-
-
+    # Ointment Dispensor
+            Mass of the model = m = 1.2kg
+               Torque = T = F * r 
+        F = Force
+        r = radius
+      where F = u * m
+              = 0.85 * 1.2
+               = 1.02 N
+   T = F * r
+        = 1.02 * 2.7
+           = 2.7 Nm  
 
 
