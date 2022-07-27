@@ -37,6 +37,16 @@
 
 
     # Pill Dispensor
+         Mass of the model = m = 0.8 kg 
+       Torque = T = F * r 
+        F = Force
+        r = radius
+      where F = u * m
+              = 0.85 * 0.8
+               = 0.68
+   T = F * r
+        = 0.68 * 3.1
+           = 2.1 Nm  
 
 
 
