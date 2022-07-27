@@ -23,7 +23,7 @@
 
 ## MOTOR SIZING AND ADAPTER CALCULATIONS 
 
- # Hand sanitizer
+ # Pill Dispensor 
       Mass of the model = m = 0.8 kg 
        Torque = T = F * r 
         F = Force
@@ -36,7 +36,7 @@
            = 2.1 Nm  
 
 
-    # Pill Dispensor
+    # Hand sanitizer
          Mass of the model = m = 0.8 kg 
        Torque = T = F * r 
         F = Force
