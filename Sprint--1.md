@@ -23,42 +23,51 @@
 
 ## MOTOR SIZING AND ADAPTER CALCULATIONS 
 
- # Pill Dispensor 
-      Mass of the model = m = 0.8 kg 
-       Torque = T = F * r 
-        F = Force
-        r = radius
-      where F = u * m
-              = 0.85 * 0.8
-               = 0.68 N
-   T = F * r
-        = 0.68 * 3.1
-           = 2.1 Nm  
+    v = l * b * h  
+      = 9 * 5 * 5
+       = 225 cm^3
+    density = d = m/v
+    density of acrylic sheet = 1.19 g/cm^3
+      m = 1.19 * 2.25
+       m = 267.75 gm
+       m = 0.267 kg
 
+    F = mu * m
+      = 0.5 * 0.267
+     = 0.314 N
+    
+    Torque=f*r
+          =0.134*9*10^-3
+        T=1.2*10^-3Nm
 
     # Hand sanitizer
-         Mass of the model = m = 0.7 kg 
+      V=l*b*h
+       =3*2*2
+      V=12cm^3
+         d=m/v
+      m=12*1.19
+       =14.28gm
+       m=0.01428kg
+      F=um*m
+       =0.5*0.01428
+       =0.00714N
        Torque = T = F * r 
-        F = Force
-        r = radius
-      where F = u * m
-              = 0.85 * 0.7
-               = 0.595 N 
-   T = F * r
-        = 0.595 * 2.5
-           = 1.48 Nm  
+              =0.007*3*10^-3
+           T= 2.1*10^-3 Nm  
 
     # Ointment Dispensor
-            Mass of the model = m = 1.2kg
-               Torque = T = F * r 
-        F = Force
-        r = radius
+       V=l*b*h
+         =4*4*5
+        v =80cm^3
+         m=d*v
+          =80*1.15
+         m=0.092kg
       where F = u * m
-              = 0.85 * 1.2
-               = 1.02 N
+              = 0.7 * 0.092
+              F = 0.644 N
    T = F * r
-        = 1.02 * 2.7
-           = 2.7 Nm  
+        = 0.64 * 0.2*10^-3
+           = 1.28 *10^-3 Nm  
 
    # MODEL
       Mass of the  total model = m = 3.2kg
