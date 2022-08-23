@@ -85,4 +85,6 @@
                          Adapter = 9v
                              current = 12A
 
+## FINAL MODEL 
+
 
