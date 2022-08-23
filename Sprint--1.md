@@ -86,5 +86,8 @@
                              current = 12A
 
 ## FINAL MODEL 
+     
+![image](https://user-images.githubusercontent.com/105410339/186093444-f0ba99ed-3eae-4e5a-8937-ce2cb7126dc6.png)
+
 
 
