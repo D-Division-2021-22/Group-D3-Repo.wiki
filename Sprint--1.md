@@ -55,7 +55,7 @@
               =0.007*3*10^-3
            T= 2.1*10^-3 Nm  
 
-    # Ointment Dispensor
+    # Ointment Dispenser
        V=l*b*h
          =4*4*5
         v =80cm^3
@@ -79,11 +79,11 @@
                                       = 2.72 N
                                 T = F * r
                                    = 1.87 * 2.72
-                                     = 4.9 Nm  
+                                    T = 4.9 Nm  
            #   Motor sizing
                 4 Dc motors = 100 rpm
                          Adapter = 9v
-                             current = 12A
+                             current = 2A
 
 ## FINAL MODEL 
      
