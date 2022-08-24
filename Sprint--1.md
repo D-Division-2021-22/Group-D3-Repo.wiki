@@ -23,7 +23,7 @@
 
 ## MOTOR SIZING AND ADAPTER CALCULATIONS 
     # Pills dispenser 
-    v = l * b * h  
+    v = l*b*h  
       = 9 * 5 * 5
        = 225 cm^3
     density = d = m/v
@@ -34,11 +34,11 @@
 
     F = mu * m
       = 0.5 * 0.267
-     = 0.314 N
+     = 0.314kgcm/s^2
     
     Torque=f*r
-          =0.134*9*10^-3
-        T=1.2*10^-3Nm
+          T=0.134*9*10^-3
+        T=1.2kgcm^2/s^2
 
     # Hand sanitizer
       V=l*b*h
@@ -50,10 +50,10 @@
        m=0.01428kg
       F=um*m
        =0.5*0.01428
-       =0.00714N
+       F=0.00714kgcm/s^2
        Torque = T = F * r 
               =0.007*3*10^-3
-           T= 2.1*10^-3 Nm  
+           T= 2.1kgcm^2/s^2 
 
     # Ointment Dispenser
        V=l*b*h
@@ -64,10 +64,10 @@
          m=0.092kg
       where F = u * m
               = 0.7 * 0.092
-              F = 0.644 N
+              F = 0.644kgcm/s^2
    T = F * r
         = 0.64 * 0.2*10^-3
-           = 1.28 *10^-3 Nm  
+           = 1.28kgcm^2/s^2 
 
    # MODEL
       Mass of the  total model = m = 3.2kg
@@ -76,10 +76,10 @@
                        r = radius
                          where F = u * m
                                = 0.85 * 3.2
-                                      = 2.72 N
+                                      F= 2.72kgcm/s^2
                                 T = F * r
                                    = 1.87 * 2.72
-                                    T = 4.9 Nm  
+                                    T = 4.9kgcm^2/s^2 
            #   Motor sizing
                 4 Dc motors = 100 rpm
                          Adapter = 9v
