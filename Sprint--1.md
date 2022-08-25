@@ -81,7 +81,7 @@
                                    = 1.87 * 2.72
                                     T = 4.9kgcm^2/s^2 
            #   Motor sizing
-                4 Dc motors = 100 rpm
+                4 Dc motors = 200 rpm
                          Adapter = 9v
                              current = 2A
 
